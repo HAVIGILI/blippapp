@@ -114,17 +114,13 @@ com.example.blippstore
 
 ### Prioriteringar från kravspec
 
-1. ✅ Inloggad merchant kan bläddra katalog
-2. ✅ Skapa order med en eller flera produkter
-3. ✅ Välja betalningsmetod vid checkout
-4. ✅ Ordersammanfattning med betalning, kredit och status
+- Prioritering låg på att enkelt ta sig fram och tillbaka i applikationen utan problem
 
 ### Antaganden
 
-- En handlare per session
-- Varukorg per session (ej persistent)
-- Kredit max 50% av ordervärdet
-- Orderstatus alltid "Väntande"
+- "Skapa konto" behövs inte
+- Varukorg per session duger (ej persistent)
+- Orderstatus kan alltid vara "Väntande"
 
 ## AI-assistans
 

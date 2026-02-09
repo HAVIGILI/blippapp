@@ -19,6 +19,8 @@ import com.example.blippstore.ui.cart.CartActivity;
 
 public class CatalogActivity extends AppCompatActivity implements ProductAdapter.OnAddToCartListener {
 
+    private TextView cartBadge;
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -34,7 +36,10 @@ public class CatalogActivity extends AppCompatActivity implements ProductAdapter
         TextView welcome = findViewById(R.id.welcomeText);
         Button cartButton = findViewById(R.id.cartButton);
         Button logoutButton = findViewById(R.id.logoutButton);
+        cartBadge = findViewById(R.id.cartBadge);
         RecyclerView recyclerView = findViewById(R.id.productRecyclerView);
+
+        updateCartBadge();
 
         String name = SessionManager.getMerchantName(this);
         welcome.setText("Hej " + (name != null ? name : "") + "!");
@@ -60,8 +65,24 @@ public class CatalogActivity extends AppCompatActivity implements ProductAdapter
     }
 
     @Override
+    protected void onResume() {
+        super.onResume();
+        updateCartBadge();
+    }
+
+    @Override
     public void onAddToCart(Product product) {
         CartRepository.getInstance().add(product);
-        // Could show a toast or snackbar here
+        updateCartBadge();
+    }
+
+    private void updateCartBadge() {
+        int itemCount = CartRepository.getInstance().getItems().size();
+        if (itemCount > 0) {
+            cartBadge.setText(String.valueOf(itemCount));
+            cartBadge.setVisibility(android.view.View.VISIBLE);
+        } else {
+            cartBadge.setVisibility(android.view.View.GONE);
+        }
     }
 }

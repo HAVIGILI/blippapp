@@ -22,11 +22,31 @@
             android:textSize="20sp"
             android:textStyle="bold" />
 
-        <Button
-            android:id="@+id/cartButton"
+        <FrameLayout
             android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Varukorg" />
+            android:layout_height="wrap_content">
+
+            <Button
+                android:id="@+id/cartButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Varukorg" />
+
+            <TextView
+                android:id="@+id/cartBadge"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:background="@drawable/badge_bg"
+                android:text="0"
+                android:textColor="@android:color/white"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:layout_gravity="top|right"
+                android:layout_marginTop="-8dp"
+                android:layout_marginRight="-8dp" />
+
+        </FrameLayout>
 
     </LinearLayout>
 
