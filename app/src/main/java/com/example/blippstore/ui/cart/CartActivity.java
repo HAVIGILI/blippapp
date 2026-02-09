@@ -74,7 +74,7 @@ public class CartActivity extends AppCompatActivity {
 
         cartText.setText(sb.toString());
 
-        int totalCents = CartRepository.getInstance().getTotalSEK();
-        totalText.setText(String.format("Total: %,d SEK", totalCents));
+        int totalSEK = CartRepository.getInstance().getTotalSEK();
+        totalText.setText(String.format("Total: %,d SEK", totalSEK));
     }
 }
