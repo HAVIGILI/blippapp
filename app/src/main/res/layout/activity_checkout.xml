@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Välja betalningsmetod"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp" />
+
+        <TextView
+            android:id="@+id/totalText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ordervärde: 0 SEK"
+            android:textSize="16sp"
+            android:layout_marginBottom="24dp" />
+
+        <RadioGroup
+            android:id="@+id/paymentMethodGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <RadioButton
+                android:id="@+id/advancePaymentButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Förskottsbetalning - Betala innan leverans"
+                android:textSize="16sp"
+                android:padding="16dp"
+                android:background="@drawable/rounded_card_bg"
+                android:layout_margin="8dp" />
+
+            <RadioButton
+                android:id="@+id/creditButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Kredit - Betala senare (upp till 50% av ordervärde)"
+                android:textSize="16sp"
+                android:padding="16dp"
+                android:background="@drawable/rounded_card_bg"
+                android:layout_margin="8dp" />
+
+            <RadioButton
+                android:id="@+id/onSiteButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Betalning på plats - Betala när varan leveras"
+                android:textSize="16sp"
+                android:padding="16dp"
+                android:background="@drawable/rounded_card_bg"
+                android:layout_margin="8dp" />
+
+        </RadioGroup>
+
+        <Button
+            android:id="@+id/confirmButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Bekräfta order"
+            android:layout_marginTop="24dp" />
+
+    </LinearLayout>
+
+</ScrollView>

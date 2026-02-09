@@ -21,14 +21,14 @@ public class ProductRepository {
 
     private void initializeMockData() {
         // Mock wholesale products
-        products.add(new Product("p1", "Ris (25kg)", 250000));    // 2500 KES
-        products.add(new Product("p2", "Maize Meal (50kg)", 180000)); // 1800 KES
-        products.add(new Product("p3", "Sugar (20kg)", 220000));   // 2200 KES
-        products.add(new Product("p4", "Oil (20L)", 300000));      // 3000 KES
-        products.add(new Product("p5", "Beans (25kg)", 200000));   // 2000 KES
-        products.add(new Product("p6", "Wheat Flour (50kg)", 160000)); // 1600 KES
-        products.add(new Product("p7", "Salt (10kg)", 50000));     // 500 KES
-        products.add(new Product("p8", "Tea Leaves (5kg)", 400000)); // 4000 KES
+        products.add(new Product("p1", "Ris (25kg)", 2950));
+        products.add(new Product("p2", "Mjölk (50L)", 2150));
+        products.add(new Product("p3", "Socker (20kg)", 2650));
+        products.add(new Product("p4", "Olja (20L)", 3650));
+        products.add(new Product("p5", "Potatis (25kg)", 450));
+        products.add(new Product("p6", "Vetemjöl (50kg)", 1950));
+        products.add(new Product("p7", "Salt (10kg)", 6500));
+        products.add(new Product("p8", "Pasta (20kg)", 4850));
     }
 
     public List<Product> getAll() {

@@ -66,7 +66,7 @@ public class ProductAdapter extends RecyclerView.Adapter<ProductAdapter.ViewHold
         public void bind(Product product) {
             this.product = product;
             name.setText(product.name);
-            price.setText(String.format("KES %,d", product.priceCents / 100));
+            price.setText(String.format("%,d SEK", product.priceSEK));
         }
     }
 
